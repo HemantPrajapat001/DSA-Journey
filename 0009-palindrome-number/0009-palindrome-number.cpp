@@ -1,20 +1,19 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-        int long long rev=0;
-        int dup=x;
+        int long long reverse=0;
+        int duplicate=x;
         if(x==0){
             return true;
         }
         while(x>0){
-            int id=x%10;
-            rev=(rev*10)+id;
+            int lastDigit=x%10;
+            reverse=(reverse*10)+lastDigit;
             x=x/10;
         }
-        if(dup==rev){
+        if(duplicate==reverse){
             return true;
-        }
-        else{
+        }else{
             return false;
         }
     }
