@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0344-reverse-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/1796-second-largest-digit-in-a-string) |
 ## Enumeration
 |  |
 | ------- |
@@ -65,4 +66,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0204-count-primes) |
+## Hash Table
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
