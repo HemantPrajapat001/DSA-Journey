@@ -3,9 +3,9 @@ public:
 
     int gcd(int a, int b){
         while(b!=0){
-            int rem=a%b;
+            int remainder=a%b;
             a=b;
-            b=rem;
+            b=remainder;
         }
         return a;
     }
