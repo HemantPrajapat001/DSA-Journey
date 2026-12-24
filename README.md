@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0014-longest-common-prefix) |
 | [0136-single-number](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0136-single-number) |
 | [0204-count-primes](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0014-longest-common-prefix) |
 | [0344-reverse-string](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0344-reverse-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/1796-second-largest-digit-in-a-string) |
 | [1903-largest-odd-number-in-string](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/1903-largest-odd-number-in-string) |
@@ -89,4 +91,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/1903-largest-odd-number-in-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
