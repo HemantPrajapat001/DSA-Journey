@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0191-number-of-1-bits) |
 ## Bit Manipulation
 |  |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0014-longest-common-prefix) |
 | [0136-single-number](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Two Pointers
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0169-majority-element) |
 | [1796-second-largest-digit-in-a-string](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/1796-second-largest-digit-in-a-string) |
 ## Euclidean Algorithm
 |  |
@@ -100,4 +103,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0319-bulb-switcher) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
