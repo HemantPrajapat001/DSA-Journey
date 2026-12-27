@@ -1,9 +1,7 @@
 class Solution {
 public:
     string trafficSignal(int timer) {
-        //string red='Red';
-        //string orange='Orange';
-        //string green='Green';
+
         if(timer==0){
             return "Green";
         }
