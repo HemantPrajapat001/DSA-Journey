@@ -6,9 +6,8 @@ public:
         for(int i=0; i<nums.size(); i++){
             if(nums[i]==1){
                 count++;
-                maximum=max(maximum,count);
-            }
-            else{
+                maximum=max(maximum, count);
+            }else{
                 count=0;
             }
         }
