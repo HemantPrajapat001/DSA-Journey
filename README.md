@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0009-palindrome-number) |
 | [0204-count-primes](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0342-power-of-four) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0342-power-of-four) |
 ## Recursion
 |  |
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0268-missing-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Two Pointers
 |  |
@@ -86,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0205-isomorphic-strings) |
+| [0268-missing-number](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0268-missing-number) |
 | [1796-second-largest-digit-in-a-string](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/1796-second-largest-digit-in-a-string) |
 ## Euclidean Algorithm
 |  |
@@ -111,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0268-missing-number) |
 ## Counting
 |  |
 | ------- |
@@ -123,4 +128,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/3894-traffic-signal-color) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
