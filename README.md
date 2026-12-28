@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0268-missing-number) |
+| [0485-max-consecutive-ones](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/0485-max-consecutive-ones) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/HemantPrajapat001/DSA-Journey/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Two Pointers
 |  |
